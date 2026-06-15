@@ -1,0 +1,182 @@
+[
+  {
+    "disease_label":"Sinusitis",
+    "home_remedies":"Steam inhalation; Warm compress on face; Stay hydrated; Use saline nasal spray"
+  },
+  {
+    "disease_label":"UTI",
+    "home_remedies":"Drink plenty of water; Cranberry juice; Avoid caffeine; Practice good hygiene"
+  },
+  {
+    "disease_label":"Appendicitis",
+    "home_remedies":"Seek immediate medical care; Avoid eating or drinking; Do not use painkillers before diagnosis"
+  },
+  {
+    "disease_label":"Cold",
+    "home_remedies":"Rest; Drink warm fluids; Steam inhalation; Gargle with salt water"
+  },
+  {
+    "disease_label":"Acne",
+    "home_remedies":"Wash face twice daily; Apply aloe vera; Avoid oily food; Use tea tree oil"
+  },
+  {
+    "disease_label":"Jaundice",
+    "home_remedies":"Drink sugarcane juice; Eat fruits; Rest; Avoid oily food"
+  },
+  {
+    "disease_label":"Heart Attack",
+    "home_remedies":"Call for medical help immediately; Keep the patient half reclined sitting position; If patient becomes unconcious and no pulse is felt start cpr"
+  },
+  {
+    "disease_label":"Tuberculosis",
+    "home_remedies":"Eat protein-rich food; Rest; Stay hydrated; Avoid crowd exposure"
+  },
+  {
+    "disease_label":"Food Poisoning",
+    "home_remedies":"Drink plenty of fluids(ORS); Eat light and bland food; Drink ginger tea; Drink peppermint tea; Drink cumin water "
+  },
+  {
+    "disease_label":"Malaria",
+    "home_remedies":"Drink orange juice; Rest; Avoid mosquito exposure; Take prescribed meds"
+  },
+  {
+    "disease_label":"Flu",
+    "home_remedies":"Drink warm fluids; Rest; Use steam inhalation; Take honey with ginger"
+  },
+  {
+    "disease_label":"Arthritis",
+    "home_remedies":"Use warm compress; Turmeric milk; Gentle stretching; Omega-3 intake"
+  },
+  {
+    "disease_label":"Asthma",
+    "home_remedies":"Use steam inhalation; Sit upright; Practice slow breathing; Avoid allergens"
+  },
+  {
+    "disease_label":"Eye Infection",
+    "home_remedies":"Use cold compress; Clean with saline; Avoid touching eyes; Rest"
+  },
+  {
+    "disease_label":"Eczema",
+    "home_remedies":"Moisturize skin; Avoid hot showers; Use aloe vera; Wear cotton clothes"
+  },
+  {
+    "disease_label":"Obesity",
+    "home_remedies":"Eat balanced meals; Regular exercise; Avoid sugary foods; Stay active"
+  },
+  {
+    "disease_label":"Depression",
+    "home_remedies":"Exercise; Talk to someone; Maintain routine; Meditation"
+  },
+  {
+    "disease_label":"Hypertension",
+    "home_remedies":"Reduce salt intake; Practice yoga; Stay hydrated; Eat potassium-rich food"
+  },
+  {
+    "disease_label":"Constipation",
+    "home_remedies":"Eat fiber-rich food; Drink warm water; Exercise; Use natural laxatives"
+  },
+  {
+    "disease_label":"Hepatitis",
+    "home_remedies":"Drink plenty of water; Avoid alcohol; Eat a balanced diet rich in fruits and vegetables; Rest well."
+  },
+  {
+    "disease_label":"Chickenpox",
+    "home_remedies":"Oatmeal bath; Stay hydrated; Calamine lotion; Avoid scratching"
+  },
+  {
+    "disease_label":"Common Cold",
+    "home_remedies":"Stay hydrated; Drink warm fluids; Gargle with salt water; Rest; Use steam inhalation for congestion."
+  },
+  {
+    "disease_label":"Hypotension",
+    "home_remedies":"Increase salt intake (as advised by doctor); Drink more fluids; Eat small frequent meals; Avoid sudden standing."
+  },
+  {
+    "disease_label":"Gastritis",
+    "home_remedies":"Eat small meals; Avoid spicy food; Drink coconut water; Use ginger tea"
+  },
+  {
+    "disease_label":"Anxiety",
+    "home_remedies":"Practice deep breathing; Avoid caffeine; Yoga; Journaling"
+  },
+  {
+    "disease_label":"Anemia",
+    "home_remedies":"Eat iron-rich food; Take vitamin C; Avoid caffeine; Rest properly"
+  },
+  {
+    "disease_label":"Bronchitis",
+    "home_remedies":"Steam inhalation; Ginger tea; Rest; Avoid smoking"
+  },
+  {
+    "disease_label":"Thyroid Disorder",
+    "home_remedies":"Eat iodine-rich food; Exercise; Avoid soy; Stay hydrated"
+  },
+  {
+    "disease_label":"Influenza",
+    "home_remedies":"Get plenty of rest; Drink warm fluids; Steam inhalation; Eat immune-boosting foods like citrus and ginger."
+  },
+  {
+    "disease_label":"Skin Rash",
+    "home_remedies":"Apply aloe vera gel; Use cold compress; Avoid scratching; Keep skin moisturized; Use mild soap."
+  },
+  {
+    "disease_label":"COVID-19",
+    "home_remedies":"Drink plent of water; Soups and warm fluids; Sunlight exposure for15 to 20 mins; Eat easy to digest meals rich in protein and vitamins"
+  },
+  {
+    "disease_label":"Kidney Stone",
+    "home_remedies":"Drink water; Lemon juice; Avoid salt; Eat watermelon; Can also cosume bear in small amounts for long term effectiveness"
+  },
+  {
+    "disease_label":"Sore Throat",
+    "home_remedies":"Gargle with salt water; Drink warm tea with honey; Avoid cold food"
+  },
+  {
+    "disease_label":"Psoriasis",
+    "home_remedies":"Apply coconut oil; Avoid stress; Gentle sunlight; Oatmeal bath"
+  },
+  {
+    "disease_label":"Diabetes",
+    "home_remedies":"Eat fiber-rich food; Walk regularly; Avoid sugar; Drink bitter gourd juice"
+  },
+  {
+    "disease_label":"Dengue",
+    "home_remedies":"Drink papaya leaf juice; Stay hydrated; Rest; Avoid painkillers"
+  },
+  {
+    "disease_label":"Measles",
+    "home_remedies":"Take vitamin A in adequate amount; Drink spinach soup and ORS; Avoid heat exposure and take plenty of rest"
+  },
+  {
+    "disease_label":"Insomnia",
+    "home_remedies":"Maintain sleep routine; Avoid screens; Drink warm milk; Relax before bed"
+  },
+  {
+    "disease_label":"Acidity",
+    "home_remedies":"Drink cold and fat free milk; Drink water with a pinch of baking soda; Drink fennel juice or coconut water; Chew 4 to 5 basil leaves"
+  },
+  {
+    "disease_label":"Ear Infection",
+    "home_remedies":"Warm compress; Garlic oil drops; Avoid inserting objects; Rest"
+  },
+  {
+    "disease_label":"Migraine",
+    "home_remedies":"Rest in a dark room; Stay hydrated; Cold compress; Avoid bright lights"
+  },
+  {
+    "disease_label":"Allergy",
+    "home_remedies":"Avoid allergens; Take steam; Keep room clean; Use saline rinse"
+  },
+  {
+    "disease_label":"Pneumonia",
+    "home_remedies":"Stay hydrated; Rest; Steam inhalation; Drink warm soups"
+  },
+  {
+    "disease_label":"Back Pain",
+    "home_remedies":"Hot compress; Gentle stretching; Maintain posture; Use firm mattress"
+  },
+  {
+    "disease_label":"Diarrhea",
+    "home_remedies":"Stay hydrated; Eat bananas and rice; Avoid dairy; Drink ORS solution"
+  }
+]

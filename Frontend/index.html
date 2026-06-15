@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedAid - AI Medical Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <!-- Logo & New Chat -->
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i>
+                <h2>MedAid</h2>
+            </div>
+            <button class="new-chat-btn" onclick="newChat()">
+                <i class="fas fa-plus"></i> New Consultation
+            </button>
+        </div>
+
+        <!-- Profile Section -->
+        <div class="profile-section" id="profileSection">
+            <div class="profile-header" onclick="toggleProfile()">
+                <div class="profile-avatar">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <div class="profile-info">
+                    <h4 id="userName">Guest User</h4>
+                    <p id="userEmail">Not logged in</p>
+                </div>
+                <i class="fas fa-chevron-down toggle-icon" id="profileToggle"></i>
+            </div>
+            
+            <div class="profile-details" id="profileDetails">
+                <div class="profile-item">
+                    <i class="fas fa-birthday-cake"></i>
+                    <span>Age: <strong id="userAge">--</strong></span>
+                </div>
+                <div class="profile-item">
+                    <i class="fas fa-ruler-vertical"></i>
+                    <span>Height: <strong id="userHeight">--</strong></span>
+                </div>
+                <div class="profile-item">
+                    <i class="fas fa-weight"></i>
+                    <span>Weight: <strong id="userWeight">--</strong></span>
+                </div>
+                <div class="profile-item">
+                    <i class="fas fa-phone"></i>
+                    <span id="userPhone">--</span>
+                </div>
+                <button class="edit-profile-btn" onclick="editProfile()">
+                    <i class="fas fa-edit"></i> Edit Profile
+                </button>
+                <button class="logout-btn" onclick="logout()">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </div>
+
+        <!-- Common Diseases Quick Access -->
+        <div class="section">
+            <h3><i class="fas fa-stethoscope"></i> Common Conditions</h3>
+            <div class="quick-diseases">
+                <button class="disease-btn" onclick="getDiseaseInfo('Common Cold')">
+                    <i class="fas fa-wind"></i> Common Cold
+                </button>
+                <button class="disease-btn" onclick="getDiseaseInfo('Flu')">
+                    <i class="fas fa-thermometer-three-quarters"></i> Flu
+                </button>
+                <button class="disease-btn" onclick="getDiseaseInfo('Migraine')">
+                    <i class="fas fa-head-side-virus"></i> Migraine
+                </button>
+                <button class="disease-btn" onclick="getDiseaseInfo('UTI')">
+                    <i class="fas fa-procedures"></i> UTI
+                </button>
+                <button class="disease-btn" onclick="getDiseaseInfo('Allergies')">
+                    <i class="fas fa-allergies"></i> Allergies
+                </button>
+                <button class="disease-btn" onclick="getDiseaseInfo('Acne')">
+                    <i class="fas fa-face-frown"></i> Acne
+                </button>
+            </div>
+        </div>
+
+        <!-- Chat History -->
+        <div class="section chat-history-section">
+            <div class="section-header">
+                <h3><i class="fas fa-history"></i> Chat History</h3>
+                <button class="clear-history-btn" onclick="clearAllHistory()">
+                    <i class="fas fa-trash"></i>
+                </button>
+            </div>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchHistory" placeholder="Search chats..." onkeyup="searchChats()">
+            </div>
+            <ul class="chat-list" id="chatList">
+                <!-- Chat history items will be dynamically added here -->
+            </ul>
+        </div>
+    </div>
+
+    <!-- Chat Area -->
+    <div class="chat-area">
+        <!-- Chat Header -->
+        <div class="chat-header">
+            <div class="header-left">
+                <i class="fas fa-robot"></i>
+                <div>
+                    <h3>AI Medical Assistant</h3>
+                    <p class="status"><span class="status-dot"></span> Online</p>
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="icon-btn" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="icon-btn" onclick="exportChat()">
+                    <i class="fas fa-download"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chat-messages" id="chatBox">
+            <!-- Welcome Message -->
+            <div class="welcome-screen" id="welcomeScreen">
+                <div class="welcome-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <h1>Welcome to MedAid</h1>
+                <p>Your AI-powered medical assistant</p>
+                <div class="welcome-features">
+                    <div class="feature">
+                        <i class="fas fa-brain"></i>
+                        <h4>AI Diagnosis</h4>
+                        <p>Advanced symptom analysis</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-pills"></i>
+                        <h4>Home Remedies</h4>
+                        <p>Natural treatment suggestions</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-clock"></i>
+                        <h4>24/7 Available</h4>
+                        <p>Get help anytime</p>
+                    </div>
+                </div>
+                <div class="quick-suggestions">
+                    <p>Try asking:</p>
+                    <button onclick="quickSuggestion('I have a fever, cough, and body aches')">
+                        <i class="fas fa-temperature-high"></i> Fever & cough
+                    </button>
+                    <button onclick="quickSuggestion('I have a severe headache and nausea')">
+                        <i class="fas fa-head-side-cough"></i> Headache
+                    </button>
+                    <button onclick="quickSuggestion('I have frequent urination and burning sensation')">
+                        <i class="fas fa-restroom"></i> Urinary issues
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <div class="input-container">
+                <button class="attach-btn" onclick="attachFile()">
+                    <i class="fas fa-paperclip"></i>
+                </button>
+                <textarea 
+                    id="userInput" 
+                    placeholder="Describe your symptoms in detail..."
+                    rows="1"
+                    onkeypress="handleKeyPress(event)"
+                    oninput="autoResize(this)"
+                ></textarea>
+                <button class="send-btn" onclick="sendMessage()" id="sendBtn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+            <div class="input-info">
+                <p><i class="fas fa-info-circle"></i> For emergencies, call 911 or visit the nearest hospital</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- Edit Profile Modal -->
+<div class="modal" id="profileModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3><i class="fas fa-user-edit"></i> Edit Profile</h3>
+            <button class="close-btn" onclick="closeProfileModal()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="modal-body">
+            <div class="form-group">
+                <label><i class="fas fa-user"></i> Full Name</label>
+                <input type="text" id="editName" placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-birthday-cake"></i> Age</label>
+                <input type="number" id="editAge" placeholder="Enter your age">
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-ruler-vertical"></i> Height (cm)</label>
+                <input type="number" id="editHeight" placeholder="Enter height in cm">
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-weight"></i> Weight (kg)</label>
+                <input type="number" id="editWeight" placeholder="Enter weight in kg">
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-phone"></i> Phone Number</label>
+                <input type="tel" id="editPhone" placeholder="Enter phone number">
+            </div>
+        </div>
+        <div class="modal-footer">
+            <button class="cancel-btn" onclick="closeProfileModal()">Cancel</button>
+            <button class="save-btn" onclick="saveProfile()">Save Changes</button>
+        </div>
+    </div>
+</div>
+
+<!-- Loading Overlay -->
+<div class="loading-overlay" id="loadingOverlay">
+    <div class="loader">
+        <div class="pulse"></div>
+        <i class="fas fa-heartbeat"></i>
+    </div>
+    <p>Analyzing symptoms...</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

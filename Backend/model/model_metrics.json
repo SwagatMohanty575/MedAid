@@ -1,0 +1,10 @@
+{
+  "test_accuracy": 0.884,
+  "test_f1": 0.8884195457418327,
+  "test_precision": 0.9076053924961828,
+  "test_recall": 0.884,
+  "training_time_minutes": 6.901747983333333,
+  "num_diseases": 45,
+  "model_name": "dmis-lab/biobert-v1.1",
+  "training_date": "2026-02-11 00:40:17"
+}
